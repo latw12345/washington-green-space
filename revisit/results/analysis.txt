@@ -1,0 +1,31 @@
+
+At least 30% of the tract is within a mile of a green space with a mapped trail (main definition)
+  no   tracts =  1457  average lacking support = 28.3%  high need = 423 (29%)
+  yes  tracts =   313  average lacking support = 27.0%  high need = 46 (15%)
+
+Check: green space covers at least 30% of the tract
+  no   tracts =  1693  average lacking support = 28.2%  high need = 465 (27%)
+  yes  tracts =    77  average lacking support = 25.4%  high need = 4 (5%)
+
+Check: at least 30% of the tract is within a mile of any green space
+  no   tracts =   195  average lacking support = 28.4%  high need = 47 (24%)
+  yes  tracts =  1575  average lacking support = 28.0%  high need = 422 (27%)
+
+Tracts that are at least 30% green space, by the income around their green spaces
+  $75,000 or less  tracts = 25  average lacking support = 25.8%
+  above $75,000    tracts = 52  average lacking support = 25.2%
+
+Linear regression, n = 1767, standard errors clustered by county
+  within_mile_trail_pct      controls: none                     gap = -1.3 points  95% CI [-2.1, -0.5]  p = 0.0019
+  within_mile_trail_pct      controls: log_income               gap = -1.5 points  95% CI [-2.4, -0.7]  p = 0.0007
+  within_mile_trail_pct      controls: log_income, log_density  gap = -0.9 points  95% CI [-1.8, -0.1]  p = 0.0284
+  parkland_pct               controls: none                     gap = -2.8 points  95% CI [-3.8, -1.8]  p = 0.0000
+  parkland_pct               controls: log_income               gap = -3.2 points  95% CI [-4.3, -2.2]  p = 0.0000
+  parkland_pct               controls: log_income, log_density  gap = -2.0 points  95% CI [-3.3, -0.7]  p = 0.0022
+
+Does the 30% cutoff matter? Main definition, both controls
+  at least 10%  green tracts = 456  gap = -1.0 points  95% CI [-1.7, -0.2]  p = 0.0137
+  at least 20%  green tracts = 375  gap = -1.0 points  95% CI [-1.8, -0.1]  p = 0.0243
+  at least 30%  green tracts = 312  gap = -0.9 points  95% CI [-1.8, -0.1]  p = 0.0284
+  at least 40%  green tracts = 262  gap = -1.0 points  95% CI [-1.8, -0.2]  p = 0.0156
+  at least 50%  green tracts = 216  gap = -1.1 points  95% CI [-1.9, -0.2]  p = 0.0169

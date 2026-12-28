@@ -1,0 +1,11 @@
+geopandas>=1.0
+shapely>=2.0
+pandas
+numpy
+statsmodels
+libpysal
+esda
+spreg
+
+# Last run with Python 3.13, geopandas 1.2.1, shapely 2.2.0, pandas 3.0.5, numpy 2.5.3,
+# statsmodels 0.15.0, libpysal 4.15.1, esda 2.10.0, spreg 1.9.2
