@@ -43,6 +43,7 @@ The [full checks](revisit/CHECKS.md) cover other definitions, cutoffs, and model
 ## What's here
 
 - [`original/`](original): the map, with [notes](original/README.md)
+- [`original/gis-project/`](original/gis-project): the QGIS project and its data. Open `green-space.qgz`, then the layout "Final Project v4". Some older, unused layers will show as missing.
 - [`revisit/`](revisit): the [checks](revisit/CHECKS.md), scripts, data, and [instructions](revisit/README.md)
 
 The [tracts](revisit/data/tracts.geojson), the [one-mile zone](revisit/data/one_mile_zone.geojson), and the [241 green spaces](revisit/data/green_spaces_with_trail.geojson) open as interactive maps on GitHub.
